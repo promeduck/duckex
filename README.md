@@ -7,7 +7,7 @@ SPDX-License-Identifier: Apache-2.0
 
 # Duckex
 
-A naive DuckDB binding for Elixir via Rust port, primarily for testing DuckLake functionality.
+A native DuckDB binding for Elixir via Rust port, primarily for testing DuckLake functionality.
 
 ## Installation
 
@@ -52,8 +52,8 @@ Duckex.query!(conn, """
 
 # Insert data
 Duckex.query!(conn, """
-INSERT INTO my_ducklake.my_demo_table (id, name, created_at)
-VALUES (2, 'Bob', CURRENT_TIMESTAMP), (3, 'Charlie', CURRENT_TIMESTAMP)
+  INSERT INTO my_ducklake.my_demo_table (id, name, created_at)
+  VALUES (2, 'Bob', CURRENT_TIMESTAMP), (3, 'Charlie', CURRENT_TIMESTAMP)
 """, [])
 
 # Query data
